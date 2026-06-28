@@ -1,0 +1,54 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/home"
+  to = "/index.html"
+  status = 301
+
+[[redirects]]
+  from = "/our-team"
+  to = "/team.html"
+  status = 301
+
+[[redirects]]
+  from = "/why-us"
+  to = "/why-us.html"
+  status = 301
+
+[[redirects]]
+  from = "/our-planning-process"
+  to = "/planning-process.html"
+  status = 301
+
+[[redirects]]
+  from = "/our-designations"
+  to = "/designations.html"
+  status = 301
+
+[[redirects]]
+  from = "/how-we-get-paid"
+  to = "/how-we-get-paid.html"
+  status = 301
+
+[[redirects]]
+  from = "/faq"
+  to = "/faq.html"
+  status = 301
+
+[[redirects]]
+  from = "/client-log-in"
+  to = "/client-login.html"
+  status = 301
+
+[[redirects]]
+  from = "/blog"
+  to = "/blog.html"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
